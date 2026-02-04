@@ -6,24 +6,65 @@
 - We will finish this class by giving you the chance to use what you have learned in a practical context, by creating data visualizations from raw data. 
 - Choose a dataset of interest from the [City of Toronto’s Open Data Portal](https://www.toronto.ca/city-government/data-research-maps/open-data/) or [Ontario’s Open Data Catalogue](https://data.ontario.ca/). 
 - Using Python and one other data visualization software (Excel or free alternative, Tableau Public, any other tool you prefer), create two distinct visualizations from your dataset of choice.  
-- For each visualization, describe and justify: 
-    > What software did you use to create your data visualization?
 
+Dataset used: Ontario COVID-19 Cases by Public Health Unit https://data.ontario.ca/dataset/confirmed-positive-cases-of-covid-19-in-ontario 
+
+Visualization 1: COVID-19 Total Cases and Deaths in Toronto Over Time
+![COVID-19 Total Cases and Deaths in Toronto Over Time](visualization/02_activities/assignments/visualization_1_covid_cases_deaths_toronto.png)
+    > What software did you use to create your data visualization?
+    Python, specifically the pandas and matplotlib libraries
     > Who is your intended audience? 
-    
+    public health students, policy analysts, and Ontario residents interested in understanding regional COVID-19 trends over time
     > What information or message are you trying to convey with your visualization? 
-    
+    long-term relationship between total reported COVID-19 cases and deaths in Toronto over time
     > What aspects of design did you consider when making your visualization? How did you apply them? With what elements of your plots? 
-    
+    A line chart was chosen to clearly represent trends over time. Total cases and deaths were plotted on the same figure to allow direct visual comparison. Axes are clearly labeled. A legend was included to distinguish between the two variables. 
     > How did you ensure that your data visualizations are reproducible? If the tool you used to make your data visualization is not reproducible, how will this impact your data visualization? 
-    
+    it is generated entirely through scripted Python code
     > How did you ensure that your data visualization is accessible?  
-    
+    Using clear axis labels and a descriptive title. Font sizes were increased for readability. 
+
     > Who are the individuals and communities who might be impacted by your visualization?  
-    
+    Toronto residents, who are directly affected by COVID-19 outcomes
+    Healthcare professionals, who can contextualize disease burden over time
+    Policy makers and public health officials, who rely on historical data to inform preparedness and response strategies
+
     > How did you choose which features of your chosen dataset to include or exclude from your visualization? 
-    
+    Only Total Cases and Deaths were included to maintain a focused narrative on overall disease burden and mortality. Other available variables like testing volume and ICU admissions were excluded to avoid overloading the visualization and to keep the message clear and interpretable for a broad audience.
+
     > What ‘underwater labour’ contributed to your final data visualization product?
+    Reviewing and understanding the structure of the raw dataset
+    Cleaning and formatting date indices for time-series plotting
+    Identifying relevant variables aligned with the visualization’s message
+    Iteratively refining labels, titles, and layout to improve clarity and accessibility
+
+Visualization 2: Daily New Deaths Over Time
+![Daily New Deaths Over Time](visualization/02_activities/assignments/visualization_2_daily_covid_deaths_toronto.png)
+    > What software did you use to create your data visualization?
+    Python, specifically the pandas and matplotlib libraries
+    > Who is your intended audience? 
+    public health students, policymakers, and Toronto residents interested in understanding the temporal severity of COVID-19 outcomes
+    > What information or message are you trying to convey with your visualization? 
+    This visualization highlights daily COVID-19 mortality trends, emphasizing periods of peak mortality and how deaths fluctuated over time
+    > What aspects of design did you consider when making your visualization? How did you apply them? With what elements of your plots? 
+    Bar chart to represent discrete daily counts
+    Overlayed rolling average to reduce noise
+    High contrast and simple color palette to maintain clarity
+    Clear labels and title to ensure interpretability without external explanation
+
+    > How did you ensure that your data visualizations are reproducible? If the tool you used to make your data visualization is not reproducible, how will this impact your data visualization? 
+    it is generated entirely through scripted Python code
+    > How did you ensure that your data visualization is accessible?  
+    Descriptive axis labels and title, all related code provided
+    > Who are the individuals and communities who might be impacted by your visualization?  
+    Toronto residents, healthcare workers, and policymakers
+    > How did you choose which features of your chosen dataset to include or exclude from your visualization? 
+    Daily reported deaths were selected to focus on disease severity. Other variables like testing volume or hospitalizations were excluded to keep the visualization focused and reduce cognitive overload.
+
+    > What ‘underwater labour’ contributed to your final data visualization product?
+    data cleaning, date formatting, handling missing values, selecting an appropriate aggregation method
+
+
 
 - This assignment is intentionally open-ended - you are free to create static or dynamic data visualizations, maps, or whatever form of data visualization you think best communicates your information to your audience of choice! 
 - Total word count should not exceed **(as a maximum) 1000 words** 
